@@ -2,9 +2,44 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
-  <title>我的網站</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rclone Personal Sync - 個人雲端同步工具</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #24292f; }
+    h1 { border-bottom: 1px solid #d0d7de; padding-bottom: 10px; }
+    h2 { margin-top: 28px; font-size: 1.25rem; }
+    .meta { color: #57606a; font-size: 0.9rem; }
+    .card { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 16px 20px; margin: 20px 0; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #d0d7de; font-size: 0.9rem; color: #57606a; }
+    footer a { color: #0969da; text-decoration: none; margin-right: 16px; }
+    footer a:hover { text-decoration: underline; }
+  </style>
 </head>
 <body>
-  <h1>Hello, GitHub Pages!</h1>
+  <h1>Rclone Personal Sync</h1>
+  <p class="meta">個人自用雲端檔案同步與備份工具（Google Drive API OAuth 介面）</p>
+
+  <div class="card">
+    <strong>應用程式簡介：</strong>
+    <p style="margin: 8px 0 0;">本應用程式為個人專屬之命令列同步介面，透過開源工具 <code>rclone</code> 連接個人 Google Drive 帳戶，用於執行本機與個人伺服器之間的自動化檔案備份及雙向同步作業。</p>
+  </div>
+
+  <h2>主要功能與資料用途</h2>
+  <ul>
+    <li><strong>檔案同步與備份：</strong>透過 Google Drive API 讀取、上傳及更新使用者授權目錄中的檔案與資料夾結構。</li>
+    <li><strong>本機端直連傳輸：</strong>所有檔案傳輸與 OAuth 憑證均直接儲存並執行於使用者個人設備，不經過任何第三方中繼伺服器。</li>
+  </ul>
+
+  <h2>相關規範與政策</h2>
+  <p>使用本應用程式前，請參閱以下文件以了解資料處理與使用規範：</p>
+  <ul>
+    <li><a href="privacy.html">隱私權政策（Privacy Policy）</a></li>
+    <li><a href="terms.html">服務條款（Terms of Service）</a></li>
+  </ul>
+
+  <footer>
+    <a href="privacy.html">隱私權政策</a>
+    <a href="terms.html">服務條款</a>
+  </footer>
 </body>
 </html>
